@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 A Food Delivery App
 
 This is a full-featured, responsive food delivery application built using the MERN stack (MongoDB, Express, React, Node.js) with Stripe payment integration. This project delivers a seamless experience for customers, administrators, and delivery personnel, combining a user-friendly frontend, a robust backend, and an intuitive admin panel into a single, comprehensive platform. 
@@ -79,3 +80,7 @@ Tomato/
 Feel free to contribute to Tomato by forking this repository, creating a new branch, and submitting a pull request. Please make sure to follow standard coding practices and add meaningful comments to your code.
 
 Enjoy exploring the code and features of Tomato, and feel free to reach out for any questions or suggestions!
+=======
+# Food_delivery_app
+Delivery application built using the MERN stack (MongoDB, Express, React, Node.js) with Stripe payment integration. This project delivers a seamless experience for customers, administrators, and delivery personnel, combining a user-friendly frontend, a robust backend, and an intuitive admin panel into a single, comprehensive platform.
+>>>>>>> 483686079fb84748e8c279bda1cf58d8e3f4cf47
